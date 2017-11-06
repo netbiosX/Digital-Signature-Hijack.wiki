@@ -1,5 +1,5 @@
 Welcome to the Digital-Signature-Hijack wiki!
 
 [Digital Certificates](https://github.com/netbiosX/Digital-Signature-Hijack/wiki/Digital-Certificates)
-[Metadata]()
+[Metadata](https://github.com/netbiosX/Digital-Signature-Hijack/wiki/Metadata)
 [Signature Validation]()
